@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  .glow-effect {
+    box-shadow: 0 0 20px rgba(50, 203, 255, 0.3), 0 0 40px rgba(50, 203, 255, 0.15);
+  }
+  
+  .shine-gradient {
+    background: linear-gradient(135deg, #32CBFF 0%, #00a3e0 100%);
+  }
+}
+
+:root {
+  --primary-glow: rgba(50, 203, 255, 0.4);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
